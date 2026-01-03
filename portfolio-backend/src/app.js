@@ -12,5 +12,4 @@ app.use("/api/projects", projectRoutes);
 app.use("/api/skill", SkillRoutes)
 app.use("/api/profile", ProfileRoutes)
 app.use("/api/admin", adminAuthRoutes)
-
 export default app;
