@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://ali-potfolio.vercel.app/api/:path*"
+      "destination": "https://ali-potfolio-backend.vercel.app/api/:path*"
     }
   ]
 }
