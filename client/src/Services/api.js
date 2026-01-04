@@ -1,14 +1,20 @@
-import axios from "axios";
+import axios from 'axios'
+const backendUrl = process.env.REACT_APP_BACKEND_URL;
+console.log("Checks",backendUrl);
 
+// Profile Api          
 export const getProfileAPI = async () => {
-  return axios.get("/api/profile");
+    const res = await axios.get(`${backendUrl}/api/profile`);
+    return res;
 };
-
+// Skill Api
 export const getSkillApi = async () => {
-  const res = await axios.get("/api/skill");
-  return res.data;
+    const res = await axios.get(`${backendUrl}/api/skill`);
+    return res.data;
 };
 
+// Project Api
 export const getProjectsApi = async () => {
-  return axios.get("/api/projects");
+    const res = await axios.get(`${backendUrl}/api/projects`);
+    return res;
 };
